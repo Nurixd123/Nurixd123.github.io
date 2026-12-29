@@ -87,12 +87,16 @@ main.doc section+h1{margin-top:72px}
 .priv p{margin:0 0 16px;font-size:18px;color:#d6e5dc}
 .priv .go{display:inline-flex;align-items:center;min-height:48px;padding:0 24px;border-radius:99px;background:var(--sun);color:#3a2405;font-weight:800;text-decoration:none}
 .priv .go+.go{background:var(--soft);color:var(--tx)}
+.sup{display:grid;grid-template-columns:1fr 1.25fr;align-items:center;gap:24px 64px;margin-top:88px;padding-bottom:48px;scroll-margin-top:96px}
+.sup p{color:#d6e5dc}.sup .adr{margin:0 0 18px;color:var(--tx);font-size:clamp(19px,2.4vw,28px);font-weight:800;overflow-wrap:anywhere;user-select:all}
+.sup .go{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border:0;border-radius:99px;background:var(--soft);color:var(--tx);font:800 17px/1.2 Nunito,sans-serif;text-decoration:none;cursor:pointer}
+.sup button.go{background:var(--sun);color:#3a2405}
 .btns{display:flex;flex-wrap:wrap;gap:12px}
 
 @media(max-width:980px){
  .top{flex-wrap:wrap}.home .top nav{display:none}
  .hero{grid-template-columns:1fr}.hero .say{padding:48px 32px 0}.scene{min-height:640px;margin-top:28px}
- .duo,.wide,.priv{grid-template-columns:1fr}.wide{padding:0 32px;gap:0}.wide>div:first-child{padding-top:44px}
+ .duo,.wide,.priv,.sup{grid-template-columns:1fr}.wide{padding:0 32px;gap:0}.wide>div:first-child{padding-top:44px}
  .pan{padding-inline:32px}.flip>div:first-child{order:0}.wide .phone{margin-top:34px}.more ul{grid-template-columns:1fr 1fr}
 }
 @media(max-width:620px){
@@ -101,5 +105,5 @@ main.doc section+h1{margin-top:72px}
  .hero,.pan{border-radius:30px}.hero .say{padding:38px 22px 0}.pan,.wide{padding-inline:22px}
  .scene{min-height:580px}.scene .phone{width:250px;left:59%;top:24px}.mizo{width:178px;left:-12px}.bub{bottom:178px;left:10px;font-size:15px;padding:9px 14px}
  .more ul{grid-template-columns:1fr;gap:22px}.cats{grid-template-columns:repeat(3,1fr)}.cats li:nth-child(n+4){display:none}
- .more,.priv{padding-top:64px}.mz{margin-top:64px}.priv{gap:18px}
+ .more,.priv{padding-top:64px}.mz,.sup{margin-top:64px}.sup{padding-bottom:36px}.sup .btns{flex-direction:column}.sup .go{justify-content:center}.priv{gap:18px}
 }
